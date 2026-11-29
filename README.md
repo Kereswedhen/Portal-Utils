@@ -22,6 +22,7 @@ Portal Utils uses Maven to handle dependencies.
 #### Requirements
 - Java 25 SDK
 - Git
+- Maven
 
 #### Compiling
 ```sh
