@@ -9,7 +9,7 @@ public final class PortalUtils extends JavaPlugin {
     public void onEnable() {
         // Plugin startup logic
         getServer().getPluginManager().registerEvents(new PortalListener(), this);
-        getLogger().info(this + " is enabled!");
+        getLogger().info(this + " has been enabled!");
     }
 
     @Override
